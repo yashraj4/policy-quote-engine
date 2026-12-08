@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/policyexplorer.tsx","./src/components/stepapplicant.tsx","./src/components/stepcoverage.tsx","./src/components/stepindicator.tsx","./src/components/steppolicybind.tsx","./src/components/stepquotereview.tsx","./src/types/insurance.ts"],"version":"5.9.3"}
